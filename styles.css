@@ -230,3 +230,10 @@ footer .ig { display: inline-flex; align-items: center; gap: 6px; }
 [dir="rtl"] .story blockquote p.big { letter-spacing: 0; line-height: 1.4; }
 .story figcaption { margin-top: 22px; display: flex; flex-direction: column; gap: 2px; }
 .story figcaption span { color: var(--muted); font-size: 15px; }
+
+/* Android waitlist link */
+p.android { margin: 12px 0 0; font-size: 15px; }
+p.android a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+p.android a:hover { text-decoration-thickness: 2px; }
+.hero p.android { color: rgba(255,255,255,.94); }
+.cta-band p.android { font-size: 15px; margin: 18px 0 0; opacity: .85; }
